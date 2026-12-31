@@ -1,12 +1,7 @@
 {
   "enabled": true,
-  "mode": "countdown",
-  "badge": "",
-  "title": "",
-  "body": "",
-  "targetDate": "2027-02-08T00:00:00Z",
-  "countdownLabel": "العد التنازلي لرمضان 2027",
-  "buttonText": "",
-  "buttonUrl": "",
-  "updatedAt": "2026-12-24"
+  "mode": "iftar",
+  "countdownLabel": "باقي على الإفطار",
+  "time": "18:00",
+  "updatedAt": "2026-12-31"
 }
